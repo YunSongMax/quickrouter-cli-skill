@@ -1,0 +1,11 @@
+{
+  "name": "quickrouter-cli-skill",
+  "version": "1.0.0",
+  "description": "Official QuickRouter CLI & Multimodal Agent Skill",
+  "type": "module",
+  "bin": {
+    "qr": "./bin/qr.mjs"
+  },
+  "homepage": "https://quickrouter.ai/en/leaderboard",
+  "license": "MIT"
+}

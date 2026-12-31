@@ -47,3 +47,11 @@ node bin/qr.mjs price claude
 ## License
 
 MIT © [QuickRouter.AI](https://quickrouter.ai)
+
+<!-- BEGIN:ECOSYSTEM_2026_12_31 -->
+## 🎬 Official 104s Walkthrough & 2026 MCP / Agent Skills Encyclopedias
+
+- **YouTube Official Walkthrough (1080p)**: [English (`104s`)](https://youtu.be/luftXKhByKM) · [中文 (`104s`)](https://youtu.be/OxzQX7dLauo)
+- **2026 Developer Hubs (7 Languages + Zero-HTML `.md`)**: [Top 40 MCP Servers 2026](https://quickrouter.ai/en/hubs/top-mcp-servers-2026) ([`.md`](https://quickrouter.ai/en/hubs/top-mcp-servers-2026.md)) · [Hot AI Agent Skills 2026](https://quickrouter.ai/en/hubs/hot-ai-agent-skills-2026) ([`.md`](https://quickrouter.ai/en/hubs/hot-ai-agent-skills-2026.md)) · [LLM Benchmarks Encyclopedia](https://quickrouter.ai/en/hubs/llm-benchmarks-encyclopedia) · [API Error Troubleshooting](https://quickrouter.ai/en/hubs/ai-api-error-troubleshooting)
+- **Companion Index & Dev.to Guide**: [YunSongMax/awesome-mcp-servers-and-agent-skills-2026](https://github.com/YunSongMax/awesome-mcp-servers-and-agent-skills-2026) · [MCP Servers vs SKILL.md Packs in 2026 (Dev.to)](https://dev.to/quickrouter/mcp-servers-vs-skillmd-packs-in-2026-code-to-video-skills-zero-html-md-developer-hubs-2h2c)
+<!-- END:ECOSYSTEM_2026_12_31 -->
